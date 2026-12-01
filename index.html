@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#fff8f5">
+  <meta name="description" content="Beautiful, freshly baked custom cakes for birthdays, weddings, baby showers and every special moment. Order your A5 Cakes creation through WhatsApp.">
+  <title>A5 Cakes | Baked with Love, Made with Passion</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">A little sweetness for your special moments <span>♡</span></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="A5 Cakes home"><span class="brand-mark">A5</span><span><b>A5 Cakes</b><small>BAKED WITH LOVE</small></span></a>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+    <nav class="main-nav"><a href="#home">Home</a><a href="#cakes">Our Cakes</a><a href="#custom">Custom Cake</a><a href="#about">Our Story</a><a href="#contact">Contact</a></nav>
+    <a class="header-cta" href="#cakes">Explore cakes <span>↗</span></a>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <span class="eyebrow"><i></i> MADE FOR YOUR MOMENTS</span>
+        <h1>Every celebration<br>deserves a <em>beautiful cake.</em></h1>
+        <p>Thoughtfully designed, freshly baked and finished with love. Let’s make your next celebration a little sweeter.</p>
+        <div class="hero-actions"><a class="button button-dark" href="#cakes">Find your cake <span>→</span></a><a class="text-link" href="#custom">Create something unique <span>↗</span></a></div>
+        <div class="hero-note"><span class="note-heart">♡</span><span><b>Baked with love</b><small>Made especially for you</small></span></div>
+      </div>
+      <div class="hero-visual"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=1100&q=88" alt="Elegant celebration cake with delicate decoration"><div class="floating-note"><span>♡</span><div><b>A little joy</b><small>in every slice</small></div></div><div class="hero-stamp">A5<br><small>CAKES</small></div></div>
+    </section>
+    <section class="intro-strip"><span>HANDCRAFTED WITH CARE</span><i>✳</i><span>FRESHLY BAKED</span><i>✳</i><span>MADE FOR YOUR MOMENTS</span><i>✳</i><span>BAKED WITH LOVE</span></section>
+    <section class="section cakes-section" id="cakes">
+      <div class="section-heading"><div><span class="eyebrow">A LITTLE SOMETHING SWEET</span><h2>Find your <em>celebration cake.</em></h2><p>Browse our creations and choose the one that feels just right.</p></div><a class="text-link desktop-link" href="#custom">Need a custom design? ↗</a></div>
+      <div class="filters" id="categoryFilters" aria-label="Filter cakes"></div>
+      <div class="cake-grid" id="cakeGrid"><div class="loading">Preparing something sweet…</div></div>
+    </section>
+    <section class="custom-banner" id="custom"><div class="custom-photo"><img src="https://images.unsplash.com/photo-1558301211-0d8c8ddee6ec?auto=format&fit=crop&w=1000&q=85" alt="Beautiful custom decorated cake"></div><div class="custom-copy"><span class="eyebrow">DREAM IT. WE’LL BAKE IT.</span><h2>Have a cake idea<br>of your <em>own?</em></h2><p>Maybe you have a photo saved, a colour palette in mind, or a little idea you can’t find in our gallery. Tell us what you’re imagining and we’ll help bring it to life.</p><a class="button button-light" href="#custom-form">Create your custom cake <span>→</span></a></div></section>
+    <section class="section custom-form-section" id="custom-form"><div class="section-heading"><div><span class="eyebrow">YOUR IDEA, YOUR WAY</span><h2>Let’s create something <em>special.</em></h2><p>Share a few details. Your request will be neatly prepared for WhatsApp.</p></div></div>
+      <form id="customOrderForm" class="order-form">
+        <div class="form-intro"><span class="form-number">01</span><div><b>Tell us about your celebration</b><small>Start with the occasion and the date.</small></div></div>
+        <div class="form-grid"><label>Your name<input name="name" required placeholder="Your name"></label><label>WhatsApp / phone number<input name="phone" type="tel" required placeholder="Your contact number"></label><label>Occasion<select name="occasion" required><option value="">Choose an occasion</option><option>Birthday</option><option>Wedding</option><option>Baby shower</option><option>Gender reveal</option><option>Anniversary</option><option>Graduation</option><option>Other celebration</option></select></label><label>When do you need it?<input name="date" type="date" required></label><label>Approx. number of servings<input name="servings" placeholder="e.g. 20 people"></label><label>Quantity<input name="quantity" type="number" min="1" value="1" required></label><label>Preferred cake flavour<input name="flavour" placeholder="e.g. Chocolate, vanilla"></label><label>Preferred colours<input name="colours" placeholder="e.g. Blush pink and white"></label><label class="full">Describe your cake idea<textarea name="details" rows="4" required placeholder="Shape, theme, decorations, message on the cake, size and any other details…"></textarea></label><label class="full">Inspiration photo (optional)<input name="reference" type="file" accept="image/*"><small class="field-help">You can attach a reference image. Please send the image separately in WhatsApp after opening your order message.</small></label></div>
+        <button class="button button-dark submit-order" type="submit">Send custom request on WhatsApp <span>↗</span></button><p class="privacy-note">No online payment. Your order is only confirmed after A5 Cakes replies and confirms availability.</p>
+      </form>
+    </section>
+    <section class="values-section" id="about"><div><span class="eyebrow">A LITTLE LOVE IN EVERY DETAIL</span><h2>Not just a cake.<br><em>A happy memory.</em></h2></div><p>At A5 Cakes, every creation is made with care, passion and a love for life’s sweetest celebrations. From a simple birthday surprise to a once-in-a-lifetime wedding, we’re honoured to be part of your story.</p></section>
+    <section class="social-section" id="contact"><span class="eyebrow">FOLLOW THE SWEETNESS</span><h2>More cakes, more <em>happy moments.</em></h2><div class="social-links"><a href="https://www.instagram.com/a5cakes.ca/" target="_blank" rel="noreferrer">Instagram ↗</a><a href="https://www.facebook.com/share/19cEZfagSD/" target="_blank" rel="noreferrer">Facebook ↗</a><a href="https://www.tiktok.com/@a5cakesbc" target="_blank" rel="noreferrer">TikTok ↗</a><a href="https://youtube.com/@a5cakes" target="_blank" rel="noreferrer">YouTube ↗</a></div><p>Have a question? Send us a message and let’s talk cake.</p><a class="button button-dark" href="#" id="generalWhatsapp">Chat with A5 Cakes <span>↗</span></a></section>
+  </main>
+  <footer class="footer"><a class="brand" href="#home"><span class="brand-mark">A5</span><span><b>A5 Cakes</b><small>BAKED WITH LOVE</small></span></a><p>Where every cake is baked with love and made with passion. ♡</p><small>© <span id="year"></span> A5 Cakes. All sweet things reserved.</small><a href="admin.html" class="admin-link">Admin</a></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body></html>
